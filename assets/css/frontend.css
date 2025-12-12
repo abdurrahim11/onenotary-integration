@@ -1,0 +1,55 @@
+.onenotary-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.onenotary-container h2 {
+    margin-bottom: 10px;
+}
+.onenotary-container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+.onenotary-form .form-group {
+    margin-bottom: 15px;
+}
+.onenotary-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.onenotary-form input[type="text"],
+.onenotary-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.onenotary-btn {
+    background-color: #0073aa;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+.onenotary-btn:hover {
+    background-color: #005a87;
+}
+.onenotary-loading {
+    text-align: center;
+    padding: 40px 20px;
+    font-style: italic;
+    color: #777;
+}
+.onenotary-session {
+    margin-top: 20px;
+}
+#onenotary-frame {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
